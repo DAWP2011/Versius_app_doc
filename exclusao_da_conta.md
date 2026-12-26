@@ -8,8 +8,7 @@ Abra o Versius App e faça login.Acesse Configurações → Configurações avan
 
 ## Opção 2: Solicitação via Web (Caso tenha desinstalado o app)
 
-Envie um e-mail para **[expansaodifusor@gmail.com](mailto:expansaodifusor@https://gmail.com)
-**, utilizando o mesmo endereço de e-mail vinculado à sua conta, com o assunto: Excluir conta.
+Envie um e-mail para **[expansaodifusor@gmail.com](mailto:expansaodifusor@gmail.com?subject=Excluir%20conta%20Versius&body=Olá,%20solicito%20a%20exclusão%20da%20minha%20conta%20no%20Versius.%0A%0AMeu%20usuário%20(@):%20%0AE-mail%20vinculado%20à%20conta:)**, utilizando o mesmo endereço de e-mail vinculado à sua conta, com o assunto: Excluir conta.
 
 Informe também seu @usuário para facilitar a identificação da conta.
 
@@ -27,6 +26,7 @@ Seu @usuário no Versius.O endereço de e-mail antigo vinculado à conta, mesmo 
 
 Um novo endereço de e-mail para contato, links de vídeos publicados ou outras informações que ajudem a identificar sua conta.
 
+**Importante:**
 Nossa equipe poderá solicitar informações ou evidências adicionais para confirmar que você é o proprietário da conta.
 
 Após a verificação da titularidade, sua solicitação de exclusão será processada. Não é necessário informar senhas.
@@ -45,7 +45,7 @@ Alguns registros técnicos de acesso são mantidos pelo prazo de 6 meses, confor
 
 Esses registros incluem data e hora de cada acesso, endereço IP, ação realizada e identificação da conta. São armazenados separadamente do conteúdo do usuário e descartados automaticamente ao final do prazo legal.
 
-Cópias de segurança:
+**Cópias de segurança:**
 
 As cópias de segurança do banco de dados são mantidas por até 30 dias. Por esse motivo, alguns dados excluídos podem permanecer temporariamente nessas cópias por até 60 dias após a solicitação de exclusão. Após esse período, serão removidos definitivamente.
 
@@ -54,8 +54,7 @@ As cópias de segurança do banco de dados são mantidas por até 30 dias. Por e
 Caso queira guardar suas informações antes de excluir a conta, você pode solicitar uma cópia dos seus dados pelo próprio aplicativo:
 
 Configurações avançadas de contas → Solicitar cópia dos meus dados.
-
-Ou ainda pelo e-mail de suporte **[expansaodifusor@gmail.com](mailto:expansaodifusor@https://gmail.com:)**
+Também é possível solicitar a cópia através do mesmo e-mail que o seu usuário está cadastrado. Informe o título **Cópia dos Dados** na mensagem para o nosso suporte. 
 
 A cópia será enviada para o e-mail vinculado à sua conta, e você receberá uma notificação no aplicativo quando estiver disponível.
 
